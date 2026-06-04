@@ -2,9 +2,9 @@
 
 ## Intern Details
 
-* Intern ID: YOUR_INTERN_ID
-* Full Name: YOUR_FULL_NAME
-* No. of Weeks: YOUR_NUMBER_OF_WEEKS
+* Intern ID: CITS3333
+* Full Name: BEJJUPALLI VINAYKUMAR
+* No. of Weeks: 04
 
 ---
 
@@ -99,4 +99,4 @@ Student-Grading-System
 
 ## Author
 
-YOUR_FULL_NAME
+BEJJUPALLI VINAYKUMAR
